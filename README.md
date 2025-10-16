@@ -1,0 +1,2 @@
+# BIT_Web_Auto_Login
+一个利用bitsrun自动登录北理工校园网的小脚本
