@@ -1,0 +1,23 @@
+# Local credentials and generated configuration
+Config.yaml
+Config*.yaml
+Config*.json
+config.yaml
+config.json
+config*.yaml
+config*.json
+[Cc]onfig*.yml
+!Config.example.yaml
+
+# Downloaded executables and runtime files
+bitsrun.exe
+*.exe
+*.log
+*.log.*
+*.tmp
+
+# OS and editor metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
